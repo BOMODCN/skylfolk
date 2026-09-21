@@ -1,0 +1,27 @@
+{
+  "entity.skylfolk.loli_boss": "Loli Lover",
+  "item.skylfolk.loli_boss_spawn_egg": "Loli Lover Spawn Egg",
+  "item.skylfolk.training_rod": "Training Rod",
+  "itemGroup.skylfolk.loli_tab": "Skylfolk",
+
+  "tooltip.skylfolk.training_rod": "Skylfolk — the only thing that can defeat \"Loli Lover\"",
+  "tooltip.skylfolk.training_rod.only": "Right-click to fire. Hitting the boss defeats it; hitting anything else does nothing.",
+
+  "msg.skylfolk.boss_awakened": "§4§l\"Loli Lover\" has awakened...",
+  "msg.skylfolk.boss_defeated": "§d§l\"Loli Lover\" has been defeated by the Training Rod.",
+
+  "msg.skylfolk.rod.disabled": "§c[Training Rod] Disabled by the server.",
+  "msg.skylfolk.rod.no_permission": "§c[Training Rod] Requires op permission level 2.",
+
+  "msg.skylfolk.gear_banned": "§c[Loli Lover] Banned gear detected: %s §7(%s)§c — confiscated by the boss",
+  "msg.skylfolk.gear_preview": "§e[Loli Lover] Warning: %s §7(%s)§e is banned and will be confiscated in combat",
+  "msg.skylfolk.gear_actionbar": "§cGear detection online",
+  "msg.skylfolk.gear_title": "§4GEAR CHECK",
+  "msg.skylfolk.gear_subtitle": "§c%s has been confiscated",
+  "msg.skylfolk.gear_subtitle_preview": "§e%s is banned gear",
+  "msg.skylfolk.gear_stash_full": "§7[Loli Lover] The boss stash is full — %s §7dropped at your feet",
+
+  "msg.skylfolk.punish_warning": "§4§lIt has set its eyes on you.",
+  "msg.skylfolk.punish_title": "§4§lCOMMAND PUNISH",
+  "msg.skylfolk.punish_subtitle": "§c\"Loli Lover\" is invoking maximum privileges..."
+}

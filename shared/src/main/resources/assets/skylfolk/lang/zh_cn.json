@@ -1,0 +1,27 @@
+{
+  "entity.skylfolk.loli_boss": "喜欢萝莉",
+  "item.skylfolk.loli_boss_spawn_egg": "喜欢萝莉刷怪蛋",
+  "item.skylfolk.training_rod": "调教棒",
+  "itemGroup.skylfolk.loli_tab": "天穹生灵",
+
+  "tooltip.skylfolk.training_rod": "天穹生灵 · 唯一能击败「喜欢萝莉」的物品",
+  "tooltip.skylfolk.training_rod.only": "右键发射；命中 Boss 即将其击败，命中其它目标无任何效果",
+
+  "msg.skylfolk.boss_awakened": "§4§l「喜欢萝莉」降临了……",
+  "msg.skylfolk.boss_defeated": "§d§l「喜欢萝莉」已被调教棒击败。",
+
+  "msg.skylfolk.rod.disabled": "§c[调教棒] 已被服务器禁用。",
+  "msg.skylfolk.rod.no_permission": "§c[调教棒] 需要管理员权限（等级 2）。",
+
+  "msg.skylfolk.gear_banned": "§c[喜欢萝莉] 检测到违规装备：%s §7（%s），已被 Boss 没收",
+  "msg.skylfolk.gear_preview": "§e[喜欢萝莉] 警告：%s §7（%s）§e 属于禁用装备，正式战斗中会被没收",
+  "msg.skylfolk.gear_actionbar": "§c装备检测系统已启动",
+  "msg.skylfolk.gear_title": "§4装备检测",
+  "msg.skylfolk.gear_subtitle": "§c%s 已被 Boss 没收",
+  "msg.skylfolk.gear_subtitle_preview": "§e%s 属于禁用装备",
+  "msg.skylfolk.gear_stash_full": "§7[喜欢萝莉] Boss 的储物栏已满，%s §7掉在了你脚下",
+
+  "msg.skylfolk.punish_warning": "§4§l它盯上你了。",
+  "msg.skylfolk.punish_title": "§4§l指令惩罚",
+  "msg.skylfolk.punish_subtitle": "§c「喜欢萝莉」正在调用最高权限……"
+}

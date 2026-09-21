@@ -1,0 +1,13 @@
+// 根工程不产出任何制品，只提供跨版本子工程的公共约定与便捷任务。
+
+subprojects {
+    // 版本号 / group 由根 gradle.properties 提供，所有子工程共享。
+    version = mod_version
+    group = mod_group_id
+}
+
+tasks.register('buildAll') {
+    group = 'skylfolk'
+    description = '构建所有 MC 版本的模组 jar'
+    dependsOn subprojects.collect { "${it.path}:build" }
+}

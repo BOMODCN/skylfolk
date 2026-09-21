@@ -1,0 +1,83 @@
+{
+  "_comment": "装备禁用规则。整合包作者可以复制本文件到自己数据包的 data/<你的命名空间>/skylfolk/banned_gear.json 来完整覆盖。",
+  "rules": [
+    {
+      "_comment": "氪金萝莉（LoliPickaxe）。它的所有物品都在 lolipickaxe 命名空间下，一条规则即可全覆盖。最危险的两件是 loli_pickaxe（左键秒杀 + 右键 50 格范围秒杀）与 small_loli_pickaxe（范围 player.attack，伤害可达 1.8e19）。",
+      "type": "namespace",
+      "values": [
+        "lolipickaxe"
+      ]
+    },
+    {
+      "_comment": "关键物品的精确列表 —— 命名空间规则已经覆盖它们，这里列出来只是为了让服主一眼看懂「为什么被 ban」。",
+      "type": "item",
+      "values": [
+        "lolipickaxe:loli_pickaxe",
+        "lolipickaxe:small_loli_pickaxe",
+        "lolipickaxe:loli_dispersal",
+        "lolipickaxe:bug_entity_clear",
+        "lolipickaxe:loli_spawn_egg"
+      ]
+    },
+    {
+      "type": "namespace",
+      "values": [
+        "avaritia",
+        "avaritianeo",
+        "draconicevolution",
+        "mekanism",
+        "projecte",
+        "tconstruct",
+        "enigmaticlegacy",
+        "iceandfire",
+        "cataclysm",
+        "apotheosis",
+        "justdirethings",
+        "powah",
+        "immersiveengineering",
+        "botania",
+        "aether",
+        "twilightforest",
+        "evilcraft",
+        "spectrum",
+        "artifacts",
+        "simplyswords",
+        "epicfight"
+      ]
+    },
+    {
+      "type": "tag",
+      "values": [
+        "#skylfolk:banned_gear",
+        "#forge:op_weapons"
+      ]
+    },
+    {
+      "type": "name",
+      "contains": [
+        "无尽",
+        "infinity",
+        "infinit",
+        "砧板",
+        "真-买",
+        "draconic",
+        "chaos",
+        "泰拉",
+        "氪金萝莉",
+        "萝莉退散",
+        "creative"
+      ]
+    }
+  ],
+  "nonVanilla": {
+    "enabled": true,
+    "weaponsOnly": true,
+    "whitelist": [
+      "minecraft",
+      "skylfolk",
+      "forge",
+      "curios"
+    ]
+  },
+  "attackDamageThreshold": 30.0
+}

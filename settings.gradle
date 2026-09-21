@@ -1,0 +1,29 @@
+// 《喜欢萝莉》Skylfolk —— 多版本 Forge 模组
+//
+// 目录约定：
+//   shared/               双版本共用的源码与资源（约 90% 的代码）
+//   versions/<mcver>/     每个 MC 版本一个子工程，承载"薄版本层"
+//                         （@Mod 入口、事件总线、网络、Compat 实现）
+//
+// 当前仅启用 1.20.1：本机 ForgeGradle 缓存中只有 1.20.1-47.2.0 的
+// userdev / mappings / MC 资源，且当前环境无外网，无法拉取 1.21.1 制品。
+// 待网络可用时，取消下面 1.21.1 一行的注释并补齐 versions/1.21.1 即可。
+
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven {
+            name = 'MinecraftForge'
+            url = 'https://maven.minecraftforge.net/'
+        }
+        maven {
+            name = 'Sponge'
+            url = 'https://repo.spongepowered.org/repository/maven-public/'
+        }
+    }
+}
+
+rootProject.name = 'skylfolk'
+
+include 'versions:1.20.1'
+// include 'versions:1.21.1'

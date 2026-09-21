@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+out/
+
+# ForgeGradle 运行目录
+run/
+run-data/
+versions/*/run/
+versions/*/run-data/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+bin/
+
+# 反编译参考源码（从 ForgeGradle 缓存提取，仅本地查阅用）
+.refsrc/
+.plan/
+
+# 系统
+Thumbs.db
+desktop.ini
+*.log

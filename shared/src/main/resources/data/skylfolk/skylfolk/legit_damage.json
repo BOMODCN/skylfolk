@@ -1,0 +1,43 @@
+{
+  "_comment": "「圆满伤害」名单。allowed 之外的伤害类型一律免疫（当 legitDamageWhitelistEnabled=true 时）；denied 优先级最高。",
+  "allowed": [
+    "minecraft:player_attack",
+    "minecraft:mob_attack",
+    "minecraft:mob_attack_no_aggro",
+    "minecraft:arrow",
+    "minecraft:trident",
+    "minecraft:thrown",
+    "minecraft:fireball",
+    "minecraft:unattributed_fireball",
+    "minecraft:wither_skull",
+    "minecraft:explosion",
+    "minecraft:player_explosion",
+    "minecraft:magic",
+    "minecraft:indirect_magic",
+    "minecraft:sonic_boom",
+    "minecraft:fall",
+    "minecraft:falling_block",
+    "minecraft:falling_stalactite",
+    "minecraft:anvil",
+    "minecraft:lava",
+    "minecraft:on_fire",
+    "minecraft:in_fire",
+    "minecraft:hot_floor",
+    "minecraft:lightning_bolt",
+    "minecraft:cactus",
+    "minecraft:sweet_berry_bush",
+    "minecraft:fly_into_wall",
+    "minecraft:sting",
+    "minecraft:freeze",
+    "minecraft:thorns",
+    "minecraft:dragon_breath",
+    "minecraft:wither",
+    "minecraft:mob_projectile"
+  ],
+  "denied": [
+    "minecraft:generic_kill",
+    "minecraft:fell_out_of_world",
+    "minecraft:out_of_world",
+    "minecraft:generic"
+  ]
+}

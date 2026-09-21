@@ -1,0 +1,26 @@
+{
+  "_comment": "Boss 可破坏方块策略。blacklist 里的方块永远不会被 Boss 拆掉；maxHardness 是硬度上限（-1 表示不限）。",
+  "blacklist": [
+    "minecraft:bedrock",
+    "minecraft:barrier",
+    "minecraft:light",
+    "minecraft:structure_void",
+    "minecraft:structure_block",
+    "minecraft:jigsaw",
+    "minecraft:command_block",
+    "minecraft:chain_command_block",
+    "minecraft:repeating_command_block",
+    "minecraft:end_portal",
+    "minecraft:end_portal_frame",
+    "minecraft:end_gateway",
+    "minecraft:nether_portal",
+    "minecraft:reinforced_deepslate",
+    "minecraft:respawn_anchor",
+    "minecraft:budding_amethyst",
+    "minecraft:spawner",
+    "minecraft:beacon",
+    "minecraft:conduit"
+  ],
+  "maxHardness": 10.0,
+  "allowBlockEntities": false
+}

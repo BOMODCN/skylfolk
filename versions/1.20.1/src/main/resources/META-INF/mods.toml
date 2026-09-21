@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "${mod_license}"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "天穹生灵 · Skylfolk"
+authors = "${mod_authors}"
+credits = "${mod_credits}"
+description = '''
+天穹生灵（Skylfolk）
+
+Boss「喜欢萝莉」—— 血量 1000 的不死之物。
+
+命名牌把僵尸命名为「喜欢萝莉」即可召唤。体型与普通僵尸一致，
+会飞行、会挖方块、会穿墙、无视视线追踪玩家。
+它免疫一切伤害：刀砍、爆炸、/kill、清实体工具全都无效。
+唯一的击败方式是使用本模组的「调教棒」（末地烛）射击它。
+
+自带末影龙式血条，且完全无声。
+'''
+
+[[dependencies.${mod_id}]]
+modId = "forge"
+type = "required"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "BOTH"

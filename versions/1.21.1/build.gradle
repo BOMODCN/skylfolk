@@ -1,0 +1,108 @@
+// ============================================================================
+//  Skylfolk —— Minecraft 1.21.1 / Forge 52.x 子工程
+//
+//  ⚠ 状态：源码已按 PLAN §15 的移植清单写好，但**尚未编译验证过**。
+//     开发这一版的机器没有外网，ForgeGradle 缓存里也没有 1.21.1 的
+//     userdev / mappings / MC 资源，无法在本地跑一次 build。
+//     联网后请执行：.\gradlew :versions:1.21.1:build
+//     首次构建会重新反编译 MC，耗时较长（10~30 分钟）。
+//
+//  源码与资源 = 本目录（薄版本层） + ../../shared（双版本共用）
+// ============================================================================
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    // 产物名与 1.20.1 保持一致：skylfolk-1.0.0.0.jar
+    // 两个版本一起构建时会互相覆盖，所以 1.21.1 额外加后缀区分。
+    archivesName = 'skylfolk-1.21.1'
+}
+
+java {
+    // 1.21.1 要求 Java 21（PLAN P-01）
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version_1211
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'info'
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        client {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        server {
+            property 'forge.enabledGameTestNamespaces', mod_id
+            args '--nogui'
+        }
+    }
+}
+
+sourceSets {
+    main {
+        java.srcDirs = ['src/main/java', '../../shared/src/main/java']
+        resources.srcDirs = ['src/main/resources', '../../shared/src/main/resources']
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version_1211}-${forge_version_1211}"
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    filteringCharset = 'UTF-8'
+
+    var replaceProperties = [
+            mod_id      : mod_id,
+            mod_name    : mod_name,
+            mod_license : mod_license,
+            mod_version : mod_version,
+            mod_authors : mod_authors,
+            mod_credits : mod_credits,
+            mod_group_id: mod_group_id
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.deprecation = true
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'   : mod_id,
+                'Specification-Vendor'  : mod_authors,
+                'Specification-Version' : '1',
+                'Implementation-Title'  : project.name,
+                'Implementation-Version': project.jar.archiveVersion,
+                'Implementation-Vendor' : mod_authors
+        ])
+    }
+    finalizedBy 'reobfJar'
+}
