@@ -256,7 +256,18 @@ versions/1.21.1/   同构，见该目录 README
 
 ## 📜 许可证
 
-本项目基于 **MIT License** 开源，© 2026 ZHCOOL520。
+本项目基于 **MIT License** 开源，© 2026 BOMOD。
 
 这是一份极为宽松的许可证：✅ 可商业使用　✅ 可修改　✅ 可再分发　✅ 可私有化使用，
 无需开源衍生作品。唯一的条件是保留版权与许可声明。完整条款见 [LICENSE](LICENSE)。
+
+---
+
+## 作者与项目地址
+
+| 项目 | 说明 |
+| --- | --- |
+| 原作者账号 | **ZHCOOL520**（BOMOD 使用过的旧 GitHub 用户名，现已不指向本项目） |
+| 原项目地址 | <https://github.com/ZHCOOL520/skylfolk>（旧用户名已失效，链接可能打不开） |
+| 现作者 | **BOMOD** — <https://github.com/BOMODCN> |
+| 现项目地址 | <https://github.com/BOMODCN/skylfolk> |
